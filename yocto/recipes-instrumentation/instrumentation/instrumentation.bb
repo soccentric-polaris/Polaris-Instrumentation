@@ -18,7 +18,7 @@ SRC_URI = "git://github.com/soccentric-polaris/Polaris-Instrumentation.git;proto
 # -- a release build must never silently float.
 # Held in its own variable: referencing SRCREV from inside SRCREV's own
 # expansion is self-referential and bitbake would recurse on it.
-INSTR_SRCREV ?= "81bd79814b5d2a89c5911e50296e075e29363dd8"
+INSTR_SRCREV ?= "2a3dad7d8424a0ca0af0bf6378c1b90d1771209f"
 SRCREV = "${@d.getVar('AUTOREV') if d.getVar('POLARIS_DEV_BUILD') == '1' else d.getVar('INSTR_SRCREV')}"
 # One version for the whole suite (REQ §2). This used to read PV from
 # S/VERSION via a python expression: PV -> S -> WORKDIR -> PV (WORKDIR's own
